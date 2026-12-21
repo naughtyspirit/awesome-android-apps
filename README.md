@@ -264,7 +264,7 @@ A curated list of awesome useful Android apps with great UI and UX. Including co
             <h2>
             <a href="http://bit.ly/1wAn6do">Tiny Apps (floating)</a>
             </h2>
-            <p>Tiny Apps are 12 floating apps, shown in small windows and staying on top of any other app.</p>
+            <p>Tiny Apps are 12 floating apps, shown in small windows and staying on top of any other app.</p></td></tr><tr><td width="125px" height="125px"><img src="https://raw.githubusercontent.com/mohnish-ydv/mohnish-island/main/fastlane/metadata/android/en-US/images/icon.png" width="96px" height="96px"/></td><td><h2><a href="https://github.com/mohnish-ydv/mohnish-island">Mohnish Island</a></h2><p>Dynamic Island-style live activity pill for Android: music, calls, charging with live watts, timers and navigation in one small pill. Free and open source (MIT), no INTERNET permission.</p>
         </td>
     </tr>
 </table>
