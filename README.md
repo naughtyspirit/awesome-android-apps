@@ -527,6 +527,17 @@ A curated list of awesome useful Android apps with great UI and UX. Including co
             <p>Plex organizes all of your video, music, and photo and streams them to all of your screens.</p>
         </td>
     </tr>
+    <tr>
+        <td width="125px" height="125px">
+            <img src="https://velatv.org/icon-192.png" width="96px" height="96px"/>
+        </td>
+        <td>
+            <h2>
+            <a href="https://play.google.com/store/apps/details?id=com.velatv.app">VelaTV</a>
+            </h2>
+            <p>Native Android TV, Google TV, and Android video player for your own files across Telegram, Google Drive, SMB/NAS, and WebDAV with a clean remote-first UI, Auto Frame Rate (AFR), and a capped self-cleaning cache (30-day free trial, paid subscription after).</p>
+        </td>
+    </tr>
 </table>
 
 ## Social
