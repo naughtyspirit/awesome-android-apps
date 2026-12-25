@@ -566,6 +566,17 @@ A curated list of awesome useful Android apps with great UI and UX. Including co
 <table border="0">
     <tr>
         <td width="125px" height="125px">
+            <img src="https://raw.githubusercontent.com/ShashankS1011/Annapurna/master/docs/annapurna-logo.png" width="96px" height="96px"/>
+        </td>
+        <td>
+            <h2>
+            <a href="https://github.com/ShashankS1011/Annapurna">Annapurna</a>
+            </h2>
+            <p>Offline-first, zero-tracker Android recipe manager, 7-day meal planner, and hands-free cooking assistant.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="125px" height="125px">
             <img src="https://lh4.ggpht.com/85E0KIyScLjN-uazCCuOst3FtP8dABTpBlAgKxLdFc4eZDUyWMNM4o-1QtlqNr-CFQg=w300" width="96px" height="96px"/>
         </td>
         <td>
